@@ -1,0 +1,15 @@
+body {
+  background-color: #f4f4f4;
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-footer {
+  background-color: #e9ecef;
+}
